@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waitless: patients book themselves, any time</title>
+  <meta name="description" content="Patient booking for small medical and dental practices. Patients book, move or cancel and get answers to common questions on your website or by text, any time. It never gives medical advice. Free, open source, and you host it.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#F4FAF8">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="docs.css">
+</head>
+<body>
+  <header class="top">
+    <img src="logo.svg" alt="Waitless" width="160" height="45">
+    <nav><a href="app/">Try the demo</a><a href="https://github.com/amancollective/waitless#install-it">Install</a><a href="https://github.com/amancollective/waitless">GitHub</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Patients book themselves at 10 PM. <em>Your phone stays quiet.</em></h1>
+      <p>For small medical and dental practices. Patients book, move or cancel an appointment and get answers to common questions from a chat on your website or by text, any time. Your team gets the schedule, and the messages that need a person.</p>
+      <p class="cta"><a class="btn primary" href="app/">Try the demo</a><a class="btn" href="chat/">Try the patient chat</a></p>
+      <img class="shot" src="example.png" alt="Two screens from Waitless with a made-up dental practice. On the left, the patient chat on a phone: Maria Gonzalez books a check-up and cleaning for Tuesday at 12:00 PM with the hygienist, gets a booking code, then asks where to park and gets the practice's own answer. On the right, the front desk's Today page: 7 patients with their times and statuses, the two booked online lately, and 2 messages waiting, including a health question the chat passed to the team.">
+    </section>
+    <section class="card">
+      <h2>What it does</h2>
+      <ul class="feats">
+        <li><b>Booking</b>Open times come from each provider's hours, your appointment types and what's already booked. Patients pick one, and get a text and a booking code.</li>
+        <li><b>Changing and cancelling</b>With the booking code and phone number on the chat, or just by replying to the text.</li>
+        <li><b>Reminders</b>A text the day before, with "Reply C to confirm".</li>
+        <li><b>Your answers</b>Parking, insurance, prices, hours: the chat answers with the words you wrote, and nothing else.</li>
+        <li><b>Messages for the team</b>Anything else, and every health question, goes to your Messages page and the front desk's email.</li>
+        <li><b>Your server</b>Everything stays on a server you choose. Conversations are deleted after 30 days, or what you set.</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>Safe by design</h2>
+      <p>Waitless never gives medical advice. Questions about symptoms, medicines or results are passed to your team. Words that may mean an emergency are checked first, every time: the patient is told to call 911 (or your number) straight away, and the message goes to the top of your list.</p>
+<pre>docker run -d -p 8080:8080 -v waitless-data:/data \
+  -e WAITLESS_PASSWORD='choose-a-long-password' \
+  -e WAITLESS_PUBLIC_URL='https://book.yourpractice.com' \
+  waitless</pre>
+    </section>
+    <section class="card">
+      <h2>Want help?</h2>
+      <p>Waitless is made by Aman Dudeja. To get it set up for your practice, get in touch at <a href="https://amandudeja.com">amandudeja.com</a>.</p>
+    </section>
+  </main>
+  <footer class="foot">Waitless is open source under the GNU AGPL, version 3. It is not a medical device and doesn't give medical advice. The demo's practice and patients are made up. Twilio is a trademark of Twilio Inc., and Claude of Anthropic; Waitless isn't made by or connected with either.</footer>
+</body>
+</html>

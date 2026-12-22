@@ -1,0 +1,40 @@
+{
+  "name": "waitless",
+  "version": "1.0.0",
+  "description": "Patient booking for small medical and dental practices, run on your own server. Patients book, move or cancel an appointment and get answers to common questions from a chat on your website or by text message, any time. It never gives medical advice: clinical questions go to your team, and emergencies are told to call for help.",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "author": "Aman Dudeja (https://amandudeja.com)",
+  "homepage": "https://github.com/amancollective/waitless",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/amancollective/waitless.git"
+  },
+  "bugs": {
+    "url": "https://github.com/amancollective/waitless/issues"
+  },
+  "keywords": [
+    "healthcare",
+    "clinic",
+    "dental",
+    "appointments",
+    "booking",
+    "patient-scheduling",
+    "sms",
+    "twilio",
+    "self-hosted"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0"
+  }
+}

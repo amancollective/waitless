@@ -1,0 +1,37 @@
+name: Something's broken
+description: Waitless isn't doing what it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options:
+        - Open times and the schedule
+        - Booking, changing and cancelling
+        - Questions and answers
+        - Emergency and medical-question checks
+        - Text messages (Twilio)
+        - Reminders
+        - The patient chat
+        - The staff dashboard
+        - Running the server
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: What happened
+      description: Say what was written or tapped, what Waitless did and what you expected. Never paste patient names, phone numbers, health details or your Twilio or Claude keys. Remove anything private first.
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device or system
+      placeholder: e.g. Docker on a VPS, Twilio number, chat on a Wix site
